@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://getbuildlayers.com/assets/aistudio/logo_02d957fd.png" alt="BuildLayers logo" width="300" />
+<img src="assets/banner.svg" alt="BuildLayers — We Build Websites That Build Businesses" width="100%" />
+
+<img src="https://getbuildlayers.com/assets/aistudio/logo_02d957fd.png" alt="BuildLayers logo" width="220" />
 
 # BuildLayers
 
@@ -79,6 +81,14 @@ That belief shapes everything BuildLayers does:
 - **Agency-level design** — made accessible to the businesses that need it most
 
 The long-term vision: a web where every great local business looks as professional online as it is in real life — and fully owns its digital presence.
+
+<div align="center">
+
+<img src="https://getbuildlayers.com/assets/founder-signature.svg" alt="Signature of Muhammad Khuhro" width="180" />
+
+**Muhammad Khuhro** · Founder, BuildLayers
+
+</div>
 
 Learn more on our [About page](https://getbuildlayers.com/about).
 
